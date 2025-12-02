@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeuroTech Ally</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Built for neurodivergent women in tech</p>
+      <h1>Reduce cognitive overload. Highlight deep technical work. Find support that fits your pace.</h1>
+      <p class="lead">NeuroTech Ally combines mental load tracking, mentorship, portfolio showcases, and community forums in one privacy-first workspace.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#start">Get Started</a>
+        <a class="btn btn--ghost" href="#features">Explore Features</a>
+      </div>
+    </div>
+    <div class="hero__stats">
+      <div>
+        <p class="stat__value">4+</p>
+        <p class="stat__label">Core Modules</p>
+      </div>
+      <div>
+        <p class="stat__value">3</p>
+        <p class="stat__label">Primary Roles</p>
+      </div>
+      <div>
+        <p class="stat__value">100%</p>
+        <p class="stat__label">User-Controlled Privacy</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="start" class="section info">
+      <div class="section__header">
+        <p class="eyebrow">Why NeuroTech Ally</p>
+        <h2>Purpose</h2>
+        <p>Support neurodivergent women in tech by easing cognitive overload, strengthening mentorship access, and surfacing deep technical contributions.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Primary Challenges</h3>
+          <ul>
+            <li>Cognitive overload from masking in traditional workplaces</li>
+            <li>Difficulty finding relatable mentors and community</li>
+            <li>Limited recognition for deep technical contributions</li>
+            <li>Fragmented tools for logging mental load and achievements</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Solution Approach</h3>
+          <ul>
+            <li>Personalized journals for mental load, stress, and achievements</li>
+            <li>Low-pressure mentorship chat plus moderated peer forums</li>
+            <li>Dashboards that visualize workload trends and wins</li>
+            <li>Granular privacy controls across data, pacing, and sharing</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="section features">
+      <div class="section__header">
+        <p class="eyebrow">Product Highlights</p>
+        <h2>Key Features</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <h3>Mental Load Tracker</h3>
+          <p>Log tasks, masking levels, and stress in one place. Charts reveal daily and weekly trends.</p>
+        </article>
+        <article>
+          <h3>Mentorship Flow</h3>
+          <p>Browse mentors, send requests, and chat asynchronously once matched—no pressure to mask.</p>
+        </article>
+        <article>
+          <h3>Portfolio & Skill Showcase</h3>
+          <p>Highlight deep technical work, gather optional feedback, and build recognition.</p>
+        </article>
+        <article>
+          <h3>Peer Forums</h3>
+          <p>Join moderated discussions with privacy controls and support from peers or mentors.</p>
+        </article>
+        <article>
+          <h3>Role-Based Dashboards</h3>
+          <p>Mentees, mentors, and admins each get tailored overview cards and quick actions.</p>
+        </article>
+        <article>
+          <h3>Privacy & Control</h3>
+          <p>Users manage sharing, consent, and pacing; admins only see anonymized trends.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section roles">
+      <div class="section__header">
+        <p class="eyebrow">Who It Serves</p>
+        <h2>User Roles</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Mentees</h3>
+          <p>Neurodivergent women in tech tracking workload, showcasing projects, finding mentors, and joining community discussions.</p>
+          <ul>
+            <li>Log tasks, stress, and masking levels</li>
+            <li>Manage mentorship requests</li>
+            <li>Add portfolio projects and control privacy</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Mentors</h3>
+          <p>Senior engineers or neurodivergent professionals offering guidance and feedback without adding pressure.</p>
+          <ul>
+            <li>Accept/decline requests</li>
+            <li>Chat asynchronously with mentees</li>
+            <li>Review portfolios and support forums</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Admins & Moderators</h3>
+          <p>Optional platform managers keeping spaces safe, handling reports, and viewing anonymized trends.</p>
+          <ul>
+            <li>Moderate forums and comments</li>
+            <li>Manage user basics (never private logs)</li>
+            <li>Monitor high-level wellbeing insights</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section flow">
+      <div class="section__header">
+        <p class="eyebrow">How It Works</p>
+        <h2>End-to-End Flow</h2>
+      </div>
+      <ol class="flow__list">
+        <li>Landing page explains benefits; users sign up by role.</li>
+        <li>Role-based dashboard surfaces mental load summaries, mentorship requests, or moderation queues.</li>
+        <li>Mentees log stress and tasks, request mentors, add portfolio entries, and join forums.</li>
+        <li>Mentors review requests, chat asynchronously, and offer portfolio feedback.</li>
+        <li>Admins moderate content and view anonymized reports to keep the community safe.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>MERN Stack: MongoDB · Express + Node.js · React</p>
+    <p>© <span id="year"></span> NeuroTech Ally. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

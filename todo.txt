@@ -1,0 +1,20 @@
+NeuroTech Ally – 16-Day MERN Build Steps
+
+Stack checkpoints: MongoDB (schemas/logs/forums), Express + Node (auth, APIs), React (dashboards, tracker, chat), Shared (privacy, testing, launch).
+
+Day 1: Confirm personas, pain points, and success criteria from `document.txt`.
+Day 2: Prioritize the four core challenges and set measurable KPIs.
+Day 3: Map user stories for mentees, mentors, admins, and optional roles.
+Day 4: Capture acceptance criteria for tracker, mentor chat, dashboards, and privacy controls.
+Day 5: Define MongoDB collections, indexes, and sample documents.
+Day 6: Outline Express/Node API routes, auth middleware, and data validation plan.
+Day 7: Scaffold React app structure (routing, layout, shared components).
+Day 8: Build mental-load tracker flow (React forms + Mongo schema validation).
+Day 9: Implement mentorship request lifecycle (Express endpoints + chat hooks).
+Day 10: Design portfolio/showcase + forum modules with moderation states.
+Day 11: Model admin/moderator tooling and anonymized reporting queries.
+Day 12: Document privacy, consent, and data-retention policies tied to permissions.
+Day 13: Plan implementation sprints, dependencies, and integration checkpoints.
+Day 14: Define testing matrix (unit, integration, accessibility, data security).
+Day 15: Outline telemetry, analytics, and go-to-market onboarding flows.
+Day 16: Run stakeholder review, capture sign-off, and log backlog/future roles.

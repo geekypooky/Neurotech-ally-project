@@ -1,0 +1,265 @@
+NeuroTech Ally Overview
+Purpose: Support neurodivergent women in tech by reducing cognitive overload, strengthening mentorship access,
+ and surfacing deep technical contributions.
+
+Primary Challenges Addressed:
+Cognitive overload caused by masking in traditional workplaces
+Social isolation and difficulty finding relatable mentors
+Limited recognition for deep technical work despite strong output
+Fragmented tools for tracking mental load, achievements, and support
+
+Solution Approach:
+Provide a personalized, interactive space to log mental load and achievements
+Enable low-pressure mentor chat, peer forums, and project showcases
+Visualize workload through dashboards and charts to highlight strengths
+Maintain user control over privacy, data sharing, and pacing
+
+Technical Stack (MERN):
+MongoDB: stores profiles, logs, mentorship links, and forum posts
+ Express + Node.js: powers APIs, authentication, and backend logic
+ React: delivers responsive, accessible, user-friendly UI components
+
+Key Features:
+Dashboards and charts to monitor workload trends and celebrate wins
+Asynchronous mentor chat for low-pressure, flexible guidance
+Peer support forums with moderation and privacy controls
+Project and skill showcase modules to gain recognition
+
+Workflow
+(for users):
+Women in tech with neurodivergent traits (Autism, ADHD, Dyslexia, Dyspraxia, etc.)
+Purpose:
+Track mental load and burnout risk
+Showcase projects and skills
+Find mentors and get guidance
+Participate in community discussions
+
+Permissions:
+Create/edit their profile
+Log daily tasks and stress levels
+Send mentorship requests
+Add projects to portfolio
+Post and comment in forums
+Control privacy settings
+ 
+ for(mentors):
+ Mentors (Secondary Users)
+Senior engineers, tech professionals, or experienced neurodivergent individuals
+
+Purpose:
+
+Guide and advise mentees
+
+Provide skill feedback and career guidance
+
+Support mental load awareness without adding pressure
+Permissions:
+
+Accept/reject mentorship requests
+
+Chat with mentees
+
+Give optional feedback on portfolios/projects
+
+Participate in community forum discussions
+Mentors (Secondary Users)
+
+Who: Senior engineers, tech professionals, or experienced neurodivergent individuals
+Purpose:
+
+Guide and advise mentees
+
+Provide skill feedback and career guidance
+
+Support mental load awareness without adding pressure
+Permissions:
+
+Accept/reject mentorship requests
+
+Chat with mentees
+
+Give optional feedback on portfolios/projects
+
+Participate in community forum discussions
+
+3. Admins / Platform Moderators (Optional)
+
+Who: App managers or moderators (could be non-technical)
+Purpose:
+
+Ensure safe and supportive environment
+
+Moderate forum content
+
+Manage user accounts if needed
+Permissions:
+
+Moderate forum posts and comments
+
+Handle reported content
+
+Manage basic user info (no sensitive mental health data access)
+
+View anonymized trends (not individual user private logs)
+
+4. Optional / Future Users
+
+Managers / HR (Optional, Anonymized Access)
+
+Can view aggregated/anonymized trends for workplace insights
+
+Cannot access personal mental load logs or sensitive info
+
+Peer Support / Community Contributors
+
+Experienced neurodivergent women providing advice in forums
+
+No access to private data unless consented
+NeuroTech Ally – User Flow
+1. Landing / Welcome Page
+
+User sees: App introduction, benefits, signup/login options.
+
+Actions:
+
+Click Signup → goes to Registration Form
+
+Click Login → goes to Login Form
+
+2. Registration / Login
+
+Mentee / Mentor / Admin chooses role
+
+Signup Form: name, email, password, role selection (mentee/mentor)
+
+Mentee extra fields: neurotype, career stage, skills, communication style
+
+Mentor extra fields: experience, domains, mentoring preference
+
+On successful login → redirected to Dashboard
+
+3. Dashboard (Role-Specific)
+
+Mentee Dashboard:
+
+Overview cards:
+
+Mental load tracker summary (chart)
+
+Mentorship requests status
+
+Portfolio highlights
+
+Forum notifications
+
+Quick actions:
+
+Log new mental load entry
+
+Browse mentors / send mentorship request
+
+Add new project to portfolio
+
+Go to forum
+
+Mentor Dashboard:
+
+Overview cards:
+
+Mentorship requests pending
+
+Active mentees list
+
+Forum notifications
+
+Quick actions:
+
+Accept/reject mentorship requests
+
+Chat with mentees
+
+View mentee portfolios (optional feedback)
+
+Admin Dashboard (Optional):
+
+Overview cards:
+
+Total users
+
+Forum moderation queue
+
+Anonymized reports
+
+Quick actions:
+
+Moderate forum
+
+Manage users
+
+4. Mental Load Tracker Flow (Mentee)
+
+Click “Add Entry” → opens form
+
+Fill task, masking level, stress level, notes
+
+Submit → saved to DB
+
+Dashboard updates charts (daily/weekly trends)
+
+Optional: Export anonymized report
+
+5. Mentorship Flow
+
+For Mentee:
+
+Browse mentors (filter by domain, experience, neurotype preference)
+
+Click “Request Mentorship”
+
+Mentor receives request → accepts/rejects
+
+Once accepted → chat becomes available
+
+Mentee can send questions, ask for feedback, share portfolio projects
+
+For Mentor:
+
+See pending mentorship requests
+
+Accept/reject requests
+
+Chat with mentee asynchronously
+
+Optional: Provide portfolio/project feedback
+
+6. Portfolio / Skill Showcase Flow
+
+Click “Add Project” → enter title, description, tags, optional attachment
+
+Save → project appears on profile
+
+Mentors/peers can view (feedback optional)
+
+7. Forum Flow
+
+Click “Forum” → view threads
+
+Can create new post
+
+Users can comment, upvote, or report posts
+
+Admins moderate posts as needed
+
+8. Notifications & Updates
+
+Dashboard shows:
+
+New messages in chat
+
+Mentorship request updates
+
+Forum replies or upvotes
+
+9. Logout / Settings
+
+Users can update profile, adjust privacy settings, or logout
